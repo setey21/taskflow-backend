@@ -103,7 +103,7 @@ test('API integration tests use a separate PostgreSQL test database', {
         token: userToken,
         body: {}
       })).status,
-      403
+      422
     );
   });
 

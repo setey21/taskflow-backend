@@ -44,7 +44,7 @@ Register or log in through `/api/v1/auth`. The existing login API returns `token
 Authorization: Bearer <JWT>
 ```
 
-Product reads require any active authenticated user. Product writes and all user-management routes require an active `ADMIN`. Task and project routes enforce ownership and membership permissions in the backend. A global `ADMIN` does not bypass project access. New task creators are derived from the JWT-authenticated user, never from request data.
+Product reads and writes require any active authenticated user. All user-management routes require an active `ADMIN`. Task and project routes enforce ownership and membership permissions in the backend. A global `ADMIN` does not bypass project access. New task creators are derived from the JWT-authenticated user, never from request data.
 
 ## API endpoints
 

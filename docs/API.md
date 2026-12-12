@@ -139,7 +139,8 @@ fixture or placeholder values.
 
 ## Existing products and user administration
 
-Product routes require JWT for reads and `ADMIN` for writes:
+Product routes require a valid JWT for reads and writes. Any active authenticated user
+can create, update, deactivate, or change the status of products:
 
 | Method and URL | Request/query | Success |
 |---|---|---|
